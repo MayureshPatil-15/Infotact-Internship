@@ -1,0 +1,23 @@
+# Aero Twin — Member 3 (Data Ingestion & Meshing) Dependencies
+# Core scientific computing & meshing
+numpy>=1.26.0
+scipy>=1.11.0
+trimesh>=4.0.0
+meshio>=5.3.4
+networkx>=3.2
+
+# Deep Learning & Physics-Informed Neural Networks (PINNs)
+torch>=2.2.0
+deepxde>=1.11.0
+
+# API, Streaming & Serialization
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+websockets>=12.0
+pydantic>=2.6.0
+pyarrow>=15.0.0
+pandas>=2.2.0
+h5py>=3.10.0
+
+# Testing & Validation
+pytest>=8.0.0
